@@ -1,0 +1,9 @@
+{
+  "version": "2.3.7",
+  "build_number": 18,
+  "force_update": false,
+  "release_notes_ar": "تحديث LabPulse v2.3.7: صلاحية المراقب، حماية المالك، عقود الأجهزة والدفتر، فلاتر المعامل، المنهج والمحاضرات، الإعدادات والثيم الداكن، وتسجيل الدخول بـ Google.",
+  "release_notes_en": "LabPulse v2.3.7: Monitor role, Super Admin protection, Equipment contracts & ledger book, Lab filters, Subject syllabus/lectures, Settings & Dark theme, and Google Sign-In.",
+  "android_apk_url": "https://github.com/AhmedSoliman3/labpulse-releases/releases/latest/download/app-release.apk",
+  "windows_url": "https://github.com/AhmedSoliman3/labpulse-releases/releases/latest/download/LabPulse-Windows.zip"
+}
