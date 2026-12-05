@@ -1,6 +1,6 @@
 {
-  "version": "2.3.11",
-  "build_number": 22,
+  "version": "2.4.0",
+  "build_number": 23,
   "force_update": false,
   "release_notes_ar": "يتوفر إصدار جديد من LabPulse يتضمن تحسينات وإصلاحات جديدة.",
   "release_notes_en": "A new LabPulse version is available with improvements and fixes.",
