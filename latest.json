@@ -1,9 +1,10 @@
 {
-  "version": "3.0.0",
-  "build_number": 28,
+  "version": "3.1.1",
+  "build_number": 30,
   "force_update": false,
   "release_notes_ar": "يتوفر إصدار جديد من LabPulse يتضمن تحسينات وإصلاحات جديدة.",
   "release_notes_en": "A new LabPulse version is available with improvements and fixes.",
   "android_apk_url": "https://github.com/AhmedSoliman3/labpulse-releases/releases/latest/download/app-release.apk",
-  "windows_url": "https://github.com/AhmedSoliman3/labpulse-releases/releases/latest/download/LabPulse-Windows.zip"
+  "windows_url": "https://github.com/AhmedSoliman3/labpulse-releases/releases/latest/download/LabPulse-Windows.zip",
+  "ios_pwa_url": "https://ahmedsoliman3.github.io/labpulse-releases/"
 }
